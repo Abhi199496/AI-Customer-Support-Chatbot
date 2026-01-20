@@ -1,0 +1,5 @@
+/* static/style.css */
+body { font-family: Arial; margin: 40px; }
+h1 { color: #2c3e50; }
+input { width: 300px; padding: 10px; }
+button { padding: 10px; background: #3498db; color: white; border: none; }
